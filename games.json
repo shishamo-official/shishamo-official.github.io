@@ -1,0 +1,8 @@
+{
+  "games": [
+    { "appId": "6834846953", "name": "きまぐれジャンプ", "cat": "ためて、はなして、ぴょん。", "icon": "https://shishamo-official.github.io/icon_jump.webp" },
+    { "appId": "6837596086", "name": "きまぐれ壁キック", "cat": "タップで、かべキック。", "icon": "https://shishamo-official.github.io/icon_kick.webp" },
+    { "appId": "6840255604", "name": "きまぐれパズル", "cat": "注文どおりに、4ひき消し。", "icon": "https://shishamo-official.github.io/icon_puzzle.webp" }
+  ],
+  "next": "つぎのゲーム、じゅんびちゅう。"
+}
