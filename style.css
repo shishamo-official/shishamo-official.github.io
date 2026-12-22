@@ -128,3 +128,5 @@ footer .fnav{display:flex;flex-wrap:wrap;gap:6px 16px;width:100%;padding-bottom:
 .goods .gph{position:relative;padding:0 0 34px 0}
 .goods .gph img.sub{position:absolute;width:40%;right:-10px;bottom:0;border:5px solid #fff;box-shadow:0 10px 24px rgba(21,23,28,.18);transform:rotate(4deg)}
 @media(max-width:760px){.goods .gph{padding-bottom:40px}.goods .gph img.sub{right:-4px;width:42%}}
+.sgrid.long img{aspect-ratio:37/32}
+@media(max-width:760px){.sgrid.long{grid-template-columns:repeat(2,1fr)}}
